@@ -1,0 +1,77 @@
+[2026-05-20 23:02:31] [INFO] PowerGuard.main: ============================================================
+[2026-05-20 23:02:31] [INFO] PowerGuard.main:   PowerGuard OS Monitor — Starting up
+[2026-05-20 23:02:31] [INFO] PowerGuard.main: ============================================================
+[2026-05-20 23:02:31] [INFO] PowerGuard.database.db_manager: Database initialized successfully.
+[2026-05-20 23:02:35] [INFO] PowerGuard.ui.main_window: MainWindow initialized and worker started.
+[2026-05-20 23:02:35] [INFO] PowerGuard.monitoring.worker: Monitor worker started.
+[2026-05-20 23:02:39] [INFO] PowerGuard.monitoring.process_monitor: Suspended process SearchProtocolHost.exe (6992)
+[2026-05-20 23:02:39] [INFO] PowerGuard.optimization.optimizer: [Optimizer] SUSPENDED: SearchProtocolHost.exe (6992) — Battery critical 7% — CPU 28.2%
+[2026-05-20 23:02:43] [INFO] PowerGuard.monitoring.process_monitor: Suspended process Antigravity.exe (3052)
+[2026-05-20 23:02:43] [INFO] PowerGuard.optimization.optimizer: [Optimizer] SUSPENDED: Antigravity.exe (3052) — Battery critical 7% — CPU 73.0%
+[2026-05-20 23:03:25] [INFO] PowerGuard.monitoring.process_monitor: Suspended process Antigravity.exe (3348)
+[2026-05-20 23:03:25] [INFO] PowerGuard.optimization.optimizer: [Optimizer] SUSPENDED: Antigravity.exe (3348) — Battery critical 7% — CPU 134.8%
+[2026-05-20 23:03:25] [INFO] PowerGuard.monitoring.process_monitor: Suspended process Antigravity.exe (8916)
+[2026-05-20 23:03:25] [INFO] PowerGuard.optimization.optimizer: [Optimizer] SUSPENDED: Antigravity.exe (8916) — Battery critical 7% — CPU 29.6%
+[2026-05-20 23:05:56] [INFO] PowerGuard.main: ============================================================
+[2026-05-20 23:05:56] [INFO] PowerGuard.main:   PowerGuard OS Monitor — Starting up
+[2026-05-20 23:05:56] [INFO] PowerGuard.main: ============================================================
+[2026-05-20 23:05:56] [INFO] PowerGuard.database.db_manager: Database initialized successfully.
+[2026-05-20 23:05:57] [INFO] PowerGuard.ui.main_window: MainWindow initialized and worker started.
+[2026-05-20 23:05:57] [INFO] PowerGuard.monitoring.worker: Monitor worker started.
+[2026-05-20 23:06:06] [INFO] PowerGuard.monitoring.process_monitor: Suspended process Antigravity.exe (6300)
+[2026-05-20 23:06:06] [INFO] PowerGuard.optimization.optimizer: [Optimizer] SUSPENDED: Antigravity.exe (6300) — Battery critical 7% — CPU 32.3%
+[2026-05-20 23:07:30] [INFO] PowerGuard.ui.wishlist_page: Wishlist: added chrome.exe
+[2026-05-20 23:07:39] [INFO] PowerGuard.ui.wishlist_page: Wishlist: removed chrome.exe
+[2026-05-20 23:16:46] [INFO] PowerGuard.database.db_manager: Database initialized successfully.
+[2026-05-20 23:16:46] [INFO] PowerGuard.ui.main_window: MainWindow initialized and worker started.
+[2026-05-20 23:16:46] [INFO] PowerGuard.monitoring.worker: Monitor worker started.
+[2026-05-20 23:16:51] [INFO] PowerGuard.capture_gui: Capturing screenshot of MainWindow...
+[2026-05-20 23:16:52] [INFO] PowerGuard.capture_gui: Screenshot successfully saved to c:\Users\huzai\OneDrive\Desktop\final project\PowerGuard\gui_screenshot.png
+[2026-05-20 23:17:10] [INFO] PowerGuard.database.db_manager: Database initialized successfully.
+[2026-05-20 23:17:10] [INFO] PowerGuard.ui.main_window: MainWindow initialized and worker started.
+[2026-05-20 23:17:10] [INFO] PowerGuard.monitoring.worker: Monitor worker started.
+[2026-05-20 23:17:15] [INFO] PowerGuard.capture_gui: Switching to Battery Page (index 2)...
+[2026-05-20 23:17:15] [INFO] PowerGuard.capture_gui: Capturing screenshot of MainWindow (Battery Page)...
+[2026-05-20 23:17:15] [INFO] PowerGuard.capture_gui: Screenshot successfully saved to c:\Users\huzai\OneDrive\Desktop\final project\PowerGuard\gui_screenshot_battery.png
+[2026-05-20 23:19:19] [INFO] PowerGuard.database.db_manager: Database initialized successfully.
+[2026-05-20 23:19:20] [INFO] PowerGuard.ui.main_window: MainWindow initialized and worker started.
+[2026-05-20 23:19:20] [INFO] PowerGuard.monitoring.worker: Monitor worker started.
+[2026-05-20 23:19:24] [INFO] PowerGuard.capture_gui_after: Capturing dashboard screenshot...
+[2026-05-20 23:19:24] [INFO] PowerGuard.capture_gui_after: Dashboard screenshot successfully saved to c:\Users\huzai\OneDrive\Desktop\final project\PowerGuard\gui_screenshot_dashboard_after.png
+[2026-05-20 23:19:24] [INFO] PowerGuard.capture_gui_after: Switching to Battery Page...
+[2026-05-20 23:19:26] [INFO] PowerGuard.capture_gui_after: Capturing battery page screenshot...
+[2026-05-20 23:19:26] [INFO] PowerGuard.capture_gui_after: Battery screenshot successfully saved to c:\Users\huzai\OneDrive\Desktop\final project\PowerGuard\gui_screenshot_battery_after.png
+[2026-05-20 23:39:28] [INFO] PowerGuard.main: ============================================================
+[2026-05-20 23:39:28] [INFO] PowerGuard.main:   PowerGuard OS Monitor — Starting up
+[2026-05-20 23:39:28] [INFO] PowerGuard.main: ============================================================
+[2026-05-20 23:39:28] [INFO] PowerGuard.database.db_manager: Database initialized successfully.
+[2026-05-20 23:39:28] [INFO] PowerGuard.ui.main_window: MainWindow initialized and worker started.
+[2026-05-20 23:39:28] [INFO] PowerGuard.monitoring.worker: Monitor worker started.
+[2026-05-20 23:42:28] [INFO] PowerGuard.main: ============================================================
+[2026-05-20 23:42:28] [INFO] PowerGuard.main:   PowerGuard OS Monitor — Starting up
+[2026-05-20 23:42:28] [INFO] PowerGuard.main: ============================================================
+[2026-05-20 23:42:28] [INFO] PowerGuard.database.db_manager: Database initialized successfully.
+[2026-05-20 23:42:28] [INFO] PowerGuard.ui.main_window: MainWindow initialized and worker started.
+[2026-05-20 23:42:29] [INFO] PowerGuard.monitoring.worker: Monitor worker started.
+[2026-05-20 23:48:43] [INFO] PowerGuard.main: ============================================================
+[2026-05-20 23:48:43] [INFO] PowerGuard.main:   PowerGuard OS Monitor — Starting up
+[2026-05-20 23:48:43] [INFO] PowerGuard.main: ============================================================
+[2026-05-20 23:48:43] [INFO] PowerGuard.database.db_manager: Database initialized successfully.
+[2026-05-20 23:48:43] [INFO] PowerGuard.ui.main_window: MainWindow initialized and worker started.
+[2026-05-20 23:48:43] [INFO] PowerGuard.monitoring.worker: Monitor worker started.
+[2026-05-20 23:59:41] [INFO] PowerGuard.main: ============================================================
+[2026-05-20 23:59:41] [INFO] PowerGuard.main:   PowerGuard OS Monitor — Starting up
+[2026-05-20 23:59:41] [INFO] PowerGuard.main: ============================================================
+[2026-05-20 23:59:41] [INFO] PowerGuard.database.db_manager: Database initialized successfully.
+[2026-05-20 23:59:41] [INFO] PowerGuard.ui.main_window: MainWindow initialized and worker started.
+[2026-05-20 23:59:41] [INFO] PowerGuard.monitoring.worker: Monitor worker started.
+[2026-05-21 00:00:45] [INFO] PowerGuard.ui.wishlist_page: Wishlist: removed discord.exe
+[2026-05-21 00:00:52] [INFO] PowerGuard.ui.wishlist_page: Wishlist: removed notepad++.exe
+[2026-05-21 00:03:20] [INFO] PowerGuard.main: ============================================================
+[2026-05-21 00:03:20] [INFO] PowerGuard.main:   PowerGuard OS Monitor — Starting up
+[2026-05-21 00:03:20] [INFO] PowerGuard.main: ============================================================
+[2026-05-21 00:03:20] [INFO] PowerGuard.database.db_manager: Database initialized successfully.
+[2026-05-21 00:03:21] [INFO] PowerGuard.ui.main_window: MainWindow initialized and worker started.
+[2026-05-21 00:03:21] [INFO] PowerGuard.monitoring.worker: Monitor worker started.
+[2026-05-21 00:04:49] [INFO] PowerGuard.monitoring.process_monitor: Suspended process Antigravity.exe (6220)
+[2026-05-21 00:04:49] [INFO] PowerGuard.optimization.optimizer: [Optimizer] SUSPENDED: Antigravity.exe (6220) — Battery critical 6% — CPU 28.4%
